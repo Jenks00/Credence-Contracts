@@ -10,9 +10,8 @@ node_modules/
 *.snapshot
 *.local
 .DS_Store
-.env
-.env.*
 .cargo_home/
 
 CLAUDE.md
 plan.md
+config.bat
